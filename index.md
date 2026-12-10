@@ -14,21 +14,24 @@ Computer system analyst with over 8 years of experience in software development,
 ## Projects
 
 ### Network & Traffic Analysis
-- [Network Traffic Analysis with Wireshark](./projects/wireshark.html)
-- [Network Traffic Analysis with Suricata](./projects/suricata.html)
+- [Network Traffic Analysis with Wireshark](./projects/network/wireshark.html)
+- [Network Traffic Analysis with Suricata](./projects/network/suricata.html)
 
 ### Web Security & Pentesting
-- [Web Application Fuzzing with Wfuzz](./projects/wfuzz.html)
-- [Burp Suite Web Security Lab](./projects/burp-suite.html)
+- [Web Application Fuzzing with Wfuzz](./projects/web/wfuzz.html)
+- [Burp Suite Web Security Lab](./projects/web/burp-suite.html)
 
 ### Forensics & OSINT Analysis
-- [OSINT Investigation Lab](./projects/osint.html)
-- [Forensics Investigation Lab](./projects/forensics.html)
+- [OSINT Investigation Lab](./projects/investigations/osint.html)
+- [Forensics Investigation Lab](./projects/investigations/forensics.html)
 
 ### Infrastructure & Systems
-- [Mini PKI Implementation](./projects/pki.html)
-- [Windows 11 Hardening](./projects/hardening.html)
-- [ZeroTier Secure Networking](./projects/zerotier.html)
+- [Mini PKI Implementation](./projects/infraestructure/pki.html)
+- [Windows 11 Hardening](./projects/infraestructure/hardening.html)
+- [ZeroTier Secure Networking](./projects/infraestructure/zerotier.html)
+
+### Challenges HTB
+- [Distract & Destroy](./projects/challenges/very-easy/distract-and-destroy.html)
 
 ---
 
