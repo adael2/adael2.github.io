@@ -1,7 +1,7 @@
 # Daniel Adalaid Carranza Alvarez
 
 **Cybersecurity & Application Support Analyst**  
-México
+México <br>
 Work authorization: CUSMA – Computer Systems Analyst (LMIA‑exempt)
 
 ---
