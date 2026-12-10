@@ -1,14 +1,13 @@
 # Daniel Adalaid Carranza Alvarez
 
 **Cybersecurity & Application Support Analyst**  
-Vancouver, BC  
+México
 Work authorization: CUSMA – Computer Systems Analyst (LMIA‑exempt)
 
 ---
 
 ## About Me
-I am a Computer Systems Analyst specializing in cybersecurity, application support, and systems troubleshooting. I enjoy analyzing system behavior, identifying vulnerabilities, and improving the reliability and security of applications and infrastructure.  
-My portfolio includes hands‑on labs in network analysis, PKI, web security, OSINT, forensics, and system hardening.
+Computer system analyst with over 8 years of experience in software development, systems analysis, technical support, and security-focused initiatives. Hands-on experience in infrastructure support, digital forensics (DFIR), OSINT investigations, and SIEM analysis. Proficient in Windows, Linux, Microsoft 365, and scripting. Proven ability to investigate incidents, correlate logs, analyze forensic artifacts, and document technical findings effectively. Recognized for fast learning, analytical thinking, and continuous improvement
 
 ---
 
@@ -35,12 +34,11 @@ My portfolio includes hands‑on labs in network analysis, PKI, web security, OS
 
 ## Skills
 
-**Cybersecurity:** PKI, malware analysis, threat detection, incident response fundamentals  
-**Tools:** Wireshark, Suricata, Wfuzz, Burp Suite, PKI utilities, ZeroTier  
+**Cybersecurity:** Vulnerability management, malware analysis, threat detection, DFIR, OSINT Investigations
+**Tools:** Wireshark, Wfuzz, Burp Suite, Splunk Elastic, Virtualization, Nmap
 **Networking:** DNS, DHCP, TLS, TCP/IP, VPNs  
-**Programming:** SQL, PL/SQL, Java, C#, .NET  
-**Cloud:** AWS (basic), Microsoft Entra  
-**Operating Systems:** Windows 11, Linux (Ubuntu/Kali)
+**Programming:** SQL, PL/SQL, Java, C#, .NET, Python, PowerShell & Bash scripting
+**Operating Systems:** Windows, Linux.
 
 ---
 
