@@ -6,7 +6,7 @@ This write-up is written in spanish on porpuse, all right and credits to: [Hugo 
 ## Objetivo
 Reducir los puntos de vida de la criatura a cero, para obtener la bandera del challenge distract and destroy the HTB.
 
-## Tools
+## Herramientas
 Contratos inteligentes de Foundry, desarollados en Etherum, para más información puedes consultarla directamente en el challenge.
 
 Intalación desde bash:
@@ -18,7 +18,7 @@ export PATH="$PATH:/directory/.foundry/bin"
 foundryup
 ```
 
-## Procedure
+## Procedimiento
 1. En primer lugar recibimos dos archivos. El Setup.sol y el Creature.sol. El que más nos importará para resolver el challenge es el Creature.sol y sus funciones.
 
 2. Revisando Creature.sol nos podemos dar cuenta que tiene la funcion de `attack(unit256 _damage)`, pero existe una condición de `tx.origin != msg.sender` en su función `_isOffBalance()` para verificar si el atacante es un contrato intermediario, y exige que `aggro != msg.sender`, es decir, necesitamos llamar a `attack` desde un contrato y no directamente desde el EOA (Externally Owned Account) para pasar esta condición.
@@ -90,8 +90,8 @@ cast call $TARGET_ADDRESS "lifePoints()" -r $RPC_URL
 
 10. Una vez que confirmemos que la criatura tiene 0 puntos de vida podemos entrar a `[ip]/flag`
 
-## Findings
+## Descubrimientos
 - La bandera fue capturada omitiendo la condición de aggro al atacar desde un contrato y un EOA.
 
-## Conclusion
+## Conclusión
 Nos muestra como pueden funcionar los contratos inteligentes y poder saltar ciertas condiciones.
