@@ -4,7 +4,7 @@
 This write-up is written in spanish on porpuse, all right and credits to: [Hugo Bear](https://www.jasonturley.xyz/hackthebox-distract-and-destroy/), for a better understandig check his page. 
 
 ## Objetivo
-Reducir los puntos de vida de la criatura a cero, para btener la bandera del challenge distract and destroy the HTB.
+Reducir los puntos de vida de la criatura a cero, para obtener la bandera del challenge distract and destroy the HTB.
 
 ## Tools
 Contratos inteligentes de Foundry, desarollados en Etherum, para más información puedes consultarla directamente en el challenge.
@@ -32,15 +32,18 @@ cast call $TARGET_ADDRESS "aggro()" --rpc-url $RPC_URL
 ```
 
 4. Llamamos `attack(unit256 _damage)` desde nuestro EOA para actualizar `aggro()` con nuestra dirección.
+
 ```
 cast send $TARGET_ADDRESS "attack(uint256)" 1000 --rpc-url $RPC_URL --private-key $PRIVATE_KEY
 ```
 
 5. Confirmamos que `aggro()` cambio de valor.
+
 ```
 cast call $TARGET_ADDRESS "aggro()" --rpc-url $RPC_URL
 ```
 6. Creamos nuestro contrato.
+
 ```
 //SPDX-License-Identifier: MIT
 pragma solidity ^0.8.13;
