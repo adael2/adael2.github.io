@@ -1,7 +1,7 @@
 # Distract and Destroy
 
 ## Disclosure
-This write-up is written in spanish on porpuse, all right and credits to: [Hugo Bear](https://www.jasonturley.xyz/hackthebox-distract-and-destroy/), for a better understandig check his page. 
+All rights and credits go to [Hugo Bear](https://www.jasonturley.xyz/hackthebox-distract-and-destroy/), this is just a translation of his solution. For a better understanding, please check his original post. 
 
 ## Objetivo
 Reducir los puntos de vida de la criatura a cero, para obtener la bandera del challenge distract and destroy the HTB.
