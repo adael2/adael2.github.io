@@ -15,6 +15,7 @@ Computer system analyst with over 8 years of experience in software development,
 
 ### Challenges HTB
 - [The Needle](./projects/challenges/very-easy/the-needle.html)
+- [BabyEncryption](./projects/challenges/very-easy/baby-encryption.html)
 
 ---
 
