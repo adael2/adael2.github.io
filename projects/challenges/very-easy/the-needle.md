@@ -2,6 +2,7 @@
 
 ## Objective
 Perform a security assessment on a device firmware image to identify potential vulnerabilities and sensitive data exposure.
+<br>
 This write-up solves [The Needle](https://app.hackthebox.com/challenges/The%2520Needle) from Hack the Box.
 
 ## Tools
