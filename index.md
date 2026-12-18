@@ -1,8 +1,7 @@
 # Daniel Adalaid Carranza Alvarez
 
-**Cybersecurity & Application Support Analyst**  
+**Cybersecurity, Application Support & DFIR Analyst**  
 México <br>
-Work authorization: CUSMA – Computer Systems Analyst (LMIA‑exempt)
 
 ---
 
@@ -17,6 +16,7 @@ Computer system analyst with over 8 years of experience in software development,
 - [The Needle](./projects/challenges/very-easy/the-needle.html)
 - [BabyEncryption](./projects/challenges/very-easy/baby-encryption.html)
 - [The Last Dance](./projects/challenges/very-easy/the-last-dance.html)
+- [Flag Command](./projects/challenges/very-easy/flag-command.html)
 
 ---
 
@@ -32,5 +32,5 @@ Computer system analyst with over 8 years of experience in software development,
 
 ## Contact
 
-**Email:** adita0898@gmail.com  
+**Email:** [Daniel Carranza](mailto:adita0898@gmail.com) 
 **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/daniel-adalaid-carranza-alvarez-5bba6aa4/)
