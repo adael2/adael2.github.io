@@ -17,6 +17,7 @@ Computer system analyst with over 8 years of experience in software development,
 - [BabyEncryption](./projects/challenges/very-easy/baby-encryption.html)
 - [The Last Dance](./projects/challenges/very-easy/the-last-dance.html)
 - [Flag Command](./projects/challenges/very-easy/flag-command.html)
+- [ReactOOPS](./projects/challenges/very-easy/react-oops.html)
 
 ---
 
