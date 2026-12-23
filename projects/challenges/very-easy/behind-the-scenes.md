@@ -14,7 +14,7 @@ This write-up solves [Behind the scenes](https://app.hackthebox.com/challenges/B
    First, after unzipping the challenge archive, I ran `strings` on the binary to look for readable text:
    ```bash
    strings ./behindthescenes
-   # Output
+   # text
    ...
    HTB{%s}
    ...
