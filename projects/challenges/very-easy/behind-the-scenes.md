@@ -12,11 +12,11 @@ This write-up solves [Behind the scenes](https://app.hackthebox.com/challenges/B
 ## Procedure
 1. **Initial Reconnaissance:**
    First, after unzipping the challenge archive, I ran `strings` on the binary to look for readable text:
-   ```bash
+   ```text
    strings ./behindthescenes
-   # text
+   # Result
    ...
-   HTB{s}
+   HTB{%s}
    ...
    ```
 
