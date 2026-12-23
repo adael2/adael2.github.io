@@ -16,7 +16,7 @@ This write-up solves [Behind the scenes](https://app.hackthebox.com/challenges/B
    strings ./behindthescenes
    # Result
    ...
-   HTB{%s}
+   HTB{ %s }
    ...
    ```
 
