@@ -6,7 +6,7 @@ México <br>
 ---
 
 ## About Me
-Computer system analyst with over 8 years of experience in software development, systems analysis, technical support, and security-focused initiatives. Hands-on experience in infrastructure support, digital forensics (DFIR), OSINT investigations, and SIEM analysis. Proficient in Windows, Linux, Microsoft 365, and scripting. Proven ability to investigate incidents, correlate logs, analyze forensic artifacts, and document technical findings effectively. Recognized for fast learning, analytical thinking, and continuous improvement
+Security Analyst with 6+ years of IT background across systems administration, infrastructure support, and software engineering in Mexico and Canada. Skilled in SIEM log correlation, alert triage, digital forensics (DFIR), OSINT, and packet analysis across Windows, Linux, and Microsoft 365 environments—validated by placing in the top 11% of Holmes CTF 2026. Uses Python, PowerShell, and Bash to automate investigations and deliver clear, actionable incident reports.
 
 ---
 
