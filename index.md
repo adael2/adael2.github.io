@@ -19,7 +19,7 @@ Computer system analyst with over 8 years of experience in software development,
 - [Flag Command](./projects/challenges/very-easy/flag-command.html)
 - [ReactOOPS](./projects/challenges/very-easy/react-oops.html)
 - [Behind the scenes](./projects/challenges/very-easy/behind-the-scenes.html)
-- [Hunting License](./projects/challenges/very-easy/hunting license.html)
+- [Hunting License](./projects/challenges/very-easy/hunting-license.html)
 
 ---
 
